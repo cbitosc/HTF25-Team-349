@@ -11,13 +11,13 @@ const Hero = () => {
 
     return (
         <div className='mx-6'>
-            <div className='max-w-7xl mx-auto my-10'>
+            <div className='max-w-7xl mx-auto -mt-5 mb-10'>
                 {/* Split Design Hero */}
                 <div className='grid grid-cols-1 lg:grid-cols-3 gap-6'>
                     
                     {/* Left Column - Main CTA Section */}
                     <div className='lg:col-span-2'>
-                        <div className='relative overflow-hidden bg-gradient-to-br from-blue-50 to-blue-100/50 border border-blue-200 rounded-2xl group'>
+                        <div className='relative overflow-hidden bg-gradient-to-br from-blue-50 to-blue-100/50 rounded-2xl group'>
                             {/* Subtle corner accent */}
                             <div className='absolute top-0 right-0 w-40 h-40 bg-blue-400/5 rounded-full blur-3xl'></div>
                             <div className='absolute bottom-0 left-0 w-32 h-32 bg-blue-300/5 rounded-full blur-2xl'></div>
@@ -67,11 +67,11 @@ const Hero = () => {
                     {/* Right Column - Feature Stack */}
                     <div className='flex flex-col gap-6'>
                         {/* Card 1 - Best Products */}
-                        <div className='relative overflow-hidden rounded-2xl group cursor-pointer'>
+                        <div className='relative overflow-hidden rounded-2xl group cursor-pointer flex-1'>
                             <div className='absolute inset-0 bg-gradient-to-br from-orange-100 to-orange-50 opacity-100'></div>
                             <div className='absolute -right-8 -bottom-8 w-24 h-24 bg-orange-200/40 rounded-full blur-xl'></div>
                             
-                            <div className='relative p-6 min-h-40 flex flex-col justify-between'>
+                            <div className='relative p-6 min-h-40 flex flex-col justify-between h-full'>
                                 <div>
                                     <div className='w-10 h-10 bg-orange-600/20 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform'>
                                         <ShoppingBag size={20} className='text-orange-600' strokeWidth={1.5} />
@@ -87,11 +87,11 @@ const Hero = () => {
                         </div>
 
                         {/* Card 2 - Discount */}
-                        <div className='relative overflow-hidden rounded-2xl group cursor-pointer'>
+                        <div className='relative overflow-hidden rounded-2xl group cursor-pointer flex-1'>
                             <div className='absolute inset-0 bg-gradient-to-br from-blue-100 to-blue-50 opacity-100'></div>
                             <div className='absolute -right-8 -bottom-8 w-24 h-24 bg-blue-200/40 rounded-full blur-xl'></div>
                             
-                            <div className='relative p-6 min-h-40 flex flex-col justify-between'>
+                            <div className='relative p-6 min-h-40 flex flex-col justify-between h-full'>
                                 <div>
                                     <div className='w-10 h-10 bg-blue-600/20 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform'>
                                         <Tag size={20} className='text-blue-600' strokeWidth={1.5} />
@@ -109,21 +109,7 @@ const Hero = () => {
 
                 </div>
 
-                {/* Stats Bar */}
-                <div className='mt-12 grid grid-cols-3 gap-4'>
-                    <div className='text-center p-4 rounded-xl border border-gray-200 hover:border-gray-300 transition-colors'>
-                        <p className='text-2xl font-bold text-slate-900'>1</p>
-                        <p className='text-xs text-slate-600 mt-1'>Products</p>
-                    </div>
-                    <div className='text-center p-4 rounded-xl border border-gray-200 hover:border-gray-300 transition-colors'>
-                        <p className='text-2xl font-bold text-slate-900'>2</p>
-                        <p className='text-xs text-slate-600 mt-1'>Happy Buyers</p>
-                    </div>
-                    <div className='text-center p-4 rounded-xl border border-gray-200 hover:border-gray-300 transition-colors'>
-                        <p className='text-2xl font-bold text-slate-900'>24/7</p>
-                        <p className='text-xs text-slate-600 mt-1'>Support</p>
-                    </div>
-                </div>
+                
             </div>
             <CategoriesMarquee />
         </div>

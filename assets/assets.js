@@ -1,40 +1,64 @@
+import gs_logo from "./gs_logo.jpg"
+import happy_store from "./happy_store.webp"
 import upload_area from "./upload_area.svg"
+import FiblazeLogo from "./Fiblaze-Logo-Color.png"
+import NexusLogo from "./image.png"
+import hero_model_img from "./hero_model_img.png"
+import hero_product_img1 from "./hero_product_img1.png"
+import hero_product_img2 from "./hero_product_img2.png"
+import product_img1 from "./product_img1.png"
+import product_img2 from "./product_img2.png"
+import product_img3 from "./product_img3.png"
+import product_img4 from "./product_img4.png"
+import product_img5 from "./product_img5.png"
+import product_img6 from "./product_img6.png"
+import product_img7 from "./product_img7.png"
+import product_img8 from "./product_img8.png"
+import product_img9 from "./product_img9.png"
+import product_img10 from "./product_img10.png"
+import product_img11 from "./product_img11.png"
+import product_img12 from "./product_img12.png"
 import { ClockFadingIcon, HeadsetIcon, SendIcon } from "lucide-react";
-
+import profile_pic1 from "./profile_pic1.jpg"
+import profile_pic2 from "./profile_pic2.jpg"
+import profile_pic3 from "./profile_pic3.jpg"
 
 export const assets = {
-    upload_area, hero_model_img
+    upload_area, hero_model_img,
+    hero_product_img1, hero_product_img2, gs_logo, FiblazeLogo, NexusLogo,
+    product_img1, product_img2, product_img3, product_img4, product_img5, product_img6,
+    product_img7, product_img8, product_img9, product_img10, product_img11, product_img12,
 }
 
-export const categories = ["Category 1", "Category 2", "Category 3", "Category 4"];
+export const categories = ["Product 1", "Product 2", "Product 3", "Product 4"];
 
 export const dummyRatingsData = [
-    { id: "rat_1", rating: 4.2, review: "Review for Product 1.", user: { name: 'User 1', image: profile_pic1 }, productId: "prod_1", createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', product: { name: 'Product 1', category:'Category 1', id:'prod_1'} },
-    { id: "rat_2", rating: 5.0, review: "Review for Product 2.", user: { name: 'User 2', image: profile_pic2 }, productId: "prod_2", createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', product: { name: 'Product 1', category:'Category 1', id:'prod_1'} },
-    { id: "rat_3", rating: 4.1, review: "Review for Product 3.", user: { name: 'User 3', image: profile_pic3 }, productId: "prod_3", createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', product: { name: 'Product 1', category:'Category 1', id:'prod_1'} },
-    { id: "rat_4", rating: 5.0, review: "Review for Product 4.", user: { name: 'User 1', image: profile_pic1 }, productId: "prod_4", createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', product: { name: 'Product 1', category:'Category 1', id:'prod_1'} },
-    { id: "rat_5", rating: 4.3, review: "Review for Product 5.", user: { name: 'User 2', image: profile_pic2 }, productId: "prod_5", createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', product: { name: 'Product 1', category:'Category 1', id:'prod_1'} },
-    { id: "rat_6", rating: 5.0, review: "Review for Product 6.", user: { name: 'User 3', image: profile_pic3 }, productId: "prod_6", createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', product: { name: 'Product 1', category:'Category 1', id:'prod_1'} },
+    { id: "rat_1", rating: 4.2, review: "I was a bit skeptical at first, but this product turned out to be even better than I imagined. The quality feels premium, it's easy to use, and it delivers exactly what was promised. I've already recommended it to friends and will definitely purchase again in the future.", user: { name: 'Kristin Watson', image: profile_pic1 }, productId: "prod_1", createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', product: { name: 'Bluetooth Speakers', category:'Electronics', id:'prod_1'} },
+    { id: "rat_2", rating: 5.0, review: "This product is great. I love it!  You made it so simple. My new site is so much faster and easier to work with than my old site.", user: { name: 'Jenny Wilson', image: profile_pic2 }, productId: "prod_2", createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', product: { name: 'Bluetooth Speakers', category:'Electronics', id:'prod_1'} },
+    { id: "rat_3", rating: 4.1, review: "This product is amazing. I love it!  You made it so simple. My new site is so much faster and easier to work with than my old site.", user: { name: 'Bessie Cooper', image: profile_pic3 }, productId: "prod_3", createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', product: { name: 'Bluetooth Speakers', category:'Electronics', id:'prod_1'} },
+    { id: "rat_4", rating: 5.0, review: "This product is great. I love it!  You made it so simple. My new site is so much faster and easier to work with than my old site.", user: { name: 'Kristin Watson', image: profile_pic1 }, productId: "prod_4", createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', product: { name: 'Bluetooth Speakers', category:'Electronics', id:'prod_1'} },
+    { id: "rat_5", rating: 4.3, review: "Overall, I'm very happy with this purchase. It works as described and feels durable. The only reason I didn't give it five stars is because of a small issue (such as setup taking a bit longer than expected, or packaging being slightly damaged). Still, highly recommend it for anyone looking for a reliable option.", user: { name: 'Jenny Wilson', image: profile_pic2 }, productId: "prod_5", createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', product: { name: 'Bluetooth Speakers', category:'Electronics', id:'prod_1'} },
+    { id: "rat_6", rating: 5.0, review: "This product is great. I love it!  You made it so simple. My new site is so much faster and easier to work with than my old site.", user: { name: 'Bessie Cooper', image: profile_pic3 }, productId: "prod_6", createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)', product: { name: 'Bluetooth Speakers', category:'Electronics', id:'prod_1'} },
 ]
 
 export const dummyStoreData = {
     id: "store_1",
     userId: "user_1",
-    name: "Store 1",
-    description: "Description for Store 1.",
-    username: "store1",
-    address: "Address for Store 1",
+    name: "Happy Shop",
+    description: "At Happy Shop, we believe shopping should be simple, smart, and satisfying. Whether you're hunting for the latest fashion trends, top-notch electronics, home essentials, or unique lifestyle products — we've got it all under one digital roof.",
+    username: "happyshop",
+    address: "3rd Floor, Happy Shop , New Building, 123 street , c sector , NY, US",
     status: "approved",
     isActive: true,
     logo: happy_store,
-    email: "store1@example.com",
+    email: "happyshop@example.com",
     contact: "+0 1234567890",
     createdAt: "2025-09-04T09:04:16.189Z",
     updatedAt: "2025-09-04T09:04:44.273Z",
     user: {
         id: "user_31dOriXqC4TATvc0brIhlYbwwc5",
-        name: "User 1",
-        email: "user1@example.com",
+        name: "Great Stack",
+        email: "user.greatstack@gmail.com",
         image: gs_logo,
     }
 }
@@ -42,12 +66,12 @@ export const dummyStoreData = {
 export const productDummyData = [
     {
         id: "prod_1",
-        name: "Product 1",
-        description: "Description for Product 1.",
+        name: "Modern table lamp",
+        description: "Modern table lamp with a sleek design. It's perfect for any room. It's made of high-quality materials and comes with a lifetime warranty. Enhance your audio experience with this earbuds. Indulge yourself in a world of pure sound with 50 hours of uninterrupted playtime. Equipped with the cutting-edge Zen Mode Tech ENC and BoomX Tech, prepare to be enthralled by a symphony of crystal-clear melodies.",
         mrp: 40,
         price: 29,
         images: [product_img1, product_img2, product_img3, product_img4],
-        category: "Category 1",
+        category: "Decoration",
         storeId: "seller_1",
         inStock: true,
         codAccepted: true,
@@ -58,8 +82,8 @@ export const productDummyData = [
     },
     {
         id: "prod_2",
-        name: "Product 2",
-        description: "Description for Product 2.",
+        name: "Smart speaker gray",
+        description: "Smart speaker with a sleek design. It's perfect for any room. It's made of high-quality materials and comes with a lifetime warranty.",
         mrp: 50,
         price: 29,
         images: [product_img2],
@@ -67,15 +91,15 @@ export const productDummyData = [
         inStock: true,
         codAccepted: true,
         store: dummyStoreData,
-        category: "Category 2",
+        category: "Speakers",
         rating: dummyRatingsData,
         createdAt: 'Sat Jul 28 2025 14:51:25 GMT+0530 (India Standard Time)',
         updatedAt: 'Sat Jul 28 2025 14:51:25 GMT+0530 (India Standard Time)',
     },
     {
         id: "prod_3",
-        name: "Product 3",
-        description: "Description for Product 3.",
+        name: "Smart watch white",
+        description: "Smart watch with a sleek design. It's perfect for any room. It's made of high-quality materials and comes with a lifetime warranty.",
         mrp: 60,
         price: 29,
         images: [product_img3],
@@ -83,15 +107,15 @@ export const productDummyData = [
         inStock: true,
         codAccepted: true,
         store: dummyStoreData,
-        category: "Category 3",
+        category: "Watch",
         rating: dummyRatingsData,
         createdAt: 'Sat Jul 27 2025 14:51:25 GMT+0530 (India Standard Time)',
         updatedAt: 'Sat Jul 27 2025 14:51:25 GMT+0530 (India Standard Time)',
     },
     {
         id: "prod_4",
-        name: "Product 4",
-        description: "Description for Product 4.",
+        name: "Wireless headphones",
+        description: "Wireless headphones with a sleek design. It's perfect for any room. It's made of high-quality materials and comes with a lifetime warranty.",
         mrp: 70,
         price: 29,
         images: [product_img4],
@@ -99,15 +123,15 @@ export const productDummyData = [
         inStock: true,
         codAccepted: true,
         store: dummyStoreData,
-        category: "Category 4",
+        category: "Headphones",
         rating: dummyRatingsData,
         createdAt: 'Sat Jul 26 2025 14:51:25 GMT+0530 (India Standard Time)',
         updatedAt: 'Sat Jul 26 2025 14:51:25 GMT+0530 (India Standard Time)',
     },
     {
         id: "prod_5",
-        name: "Product 5",
-        description: "Description for Product 5.",
+        name: "Smart watch black",
+        description: "Smart watch with a sleek design. It's perfect for any room. It's made of high-quality materials and comes with a lifetime warranty.",
         mrp: 49,
         price: 29,
         images: [product_img5],
@@ -115,15 +139,15 @@ export const productDummyData = [
         inStock: true,
         codAccepted: true,
         store: dummyStoreData,
-        category: "Category 1",
+        category: "Watch",
         rating: [...dummyRatingsData,...dummyRatingsData],
         createdAt: 'Sat Jul 25 2025 14:51:25 GMT+0530 (India Standard Time)',
         updatedAt: 'Sat Jul 25 2025 14:51:25 GMT+0530 (India Standard Time)',
     },
     {
         id: "prod_6",
-        name: "Product 6",
-        description: "Description for Product 6.",
+        name: "Security Camera",
+        description: "Security Camera with a sleek design. It's perfect for any room. It's made of high-quality materials and comes with a lifetime warranty.",
         mrp: 59,
         price: 29,
         images: [product_img6],
@@ -131,15 +155,15 @@ export const productDummyData = [
         inStock: true,
         codAccepted: true,
         store: dummyStoreData,
-        category: "Category 2",
+        category: "Camera",
         rating: [...dummyRatingsData,...dummyRatingsData],
         createdAt: 'Sat Jul 25 2025 14:51:25 GMT+0530 (India Standard Time)',
         updatedAt: 'Sat Jul 25 2025 14:51:25 GMT+0530 (India Standard Time)',
     },
     {
         id: "prod_7",
-        name: "Product 7",
-        description: "Description for Product 7.",
+        name: "Smart Pen for iPad",
+        description: "Smart Pen for iPad with a sleek design. It's perfect for any room. It's made of high-quality materials and comes with a lifetime warranty.",
         mrp: 89,
         price: 29,
         images: [product_img7],
@@ -147,15 +171,15 @@ export const productDummyData = [
         inStock: true,
         codAccepted: true,
         store: dummyStoreData,
-        category: "Category 3",
+        category: "Pen",
         rating: [...dummyRatingsData,...dummyRatingsData],
         createdAt: 'Sat Jul 24 2025 14:51:25 GMT+0530 (India Standard Time)',
         updatedAt: 'Sat Jul 24 2025 14:51:25 GMT+0530 (India Standard Time)',
     },
     {
         id: "prod_8",
-        name: "Product 8",
-        description: "Description for Product 8.",
+        name: "Home Theater",
+        description: "Home Theater with a sleek design. It's perfect for any room. It's made of high-quality materials and comes with a lifetime warranty.",
         mrp: 99,
         price: 29,
         images: [product_img8],
@@ -163,15 +187,15 @@ export const productDummyData = [
         inStock: true,
         codAccepted: true,
         store: dummyStoreData,
-        category: "Category 4",
+        category: "Theater",
         rating: [...dummyRatingsData,...dummyRatingsData],
         createdAt: 'Sat Jul 23 2025 14:51:25 GMT+0530 (India Standard Time)',
         updatedAt: 'Sat Jul 23 2025 14:51:25 GMT+0530 (India Standard Time)',
     },
     {
         id: "prod_9",
-        name: "Product 9",
-        description: "Description for Product 9.",
+        name: "Apple Wireless Earbuds",
+        description: "Apple Wireless Earbuds with a sleek design. It's perfect for any room. It's made of high-quality materials and comes with a lifetime warranty.",
         mrp: 89,
         price: 29,
         images: [product_img9],
@@ -179,15 +203,15 @@ export const productDummyData = [
         inStock: true,
         codAccepted: true,
         store: dummyStoreData,
-        category: "Category 1",
+        category: "Earbuds",
         rating: [...dummyRatingsData,...dummyRatingsData],
         createdAt: 'Sat Jul 22 2025 14:51:25 GMT+0530 (India Standard Time)',
         updatedAt: 'Sat Jul 22 2025 14:51:25 GMT+0530 (India Standard Time)',
     },
     {
         id: "prod_10",
-        name: "Product 10",
-        description: "Description for Product 10.",
+        name: "Apple Smart Watch",
+        description: "Apple Smart Watch with a sleek design. It's perfect for any room. It's made of high-quality materials and comes with a lifetime warranty.",
         mrp: 179,
         price: 29,
         images: [product_img10],
@@ -195,15 +219,15 @@ export const productDummyData = [
         inStock: true,
         codAccepted: true,
         store: dummyStoreData,
-        category: "Category 2",
+        category: "Watch",
         rating: [...dummyRatingsData,...dummyRatingsData],
         createdAt: 'Sat Jul 21 2025 14:51:25 GMT+0530 (India Standard Time)',
         updatedAt: 'Sat Jul 21 2025 14:51:25 GMT+0530 (India Standard Time)',
     },
     {
         id: "prod_11",
-        name: "Product 11",
-        description: "Description for Product 11.",
+        name: "RGB Gaming Mouse",
+        description: "RGB Gaming Mouse with a sleek design. It's perfect for any room. It's made of high-quality materials and comes with a lifetime warranty.",
         mrp: 39,
         price: 29,
         images: [product_img11],
@@ -211,15 +235,15 @@ export const productDummyData = [
         inStock: true,
         codAccepted: true,
         store: dummyStoreData,
-        category: "Category 3",
+        category: "Mouse",
         rating: [...dummyRatingsData,...dummyRatingsData],
         createdAt: 'Sat Jul 20 2025 14:51:25 GMT+0530 (India Standard Time)',
         updatedAt: 'Sat Jul 20 2025 14:51:25 GMT+0530 (India Standard Time)',
     },
     {
         id: "prod_12",
-        name: "Product 12",
-        description: "Description for Product 12.",
+        name: "Smart Home Cleaner",
+        description: "Smart Home Cleaner with a sleek design. It's perfect for any room. It's made of high-quality materials and comes with a lifetime warranty.",
         mrp: 199,
         price: 29,
         images: [product_img12],
@@ -227,7 +251,7 @@ export const productDummyData = [
         inStock: true,
         codAccepted: true,
         store: dummyStoreData,
-        category: "Category 4",
+        category: "Cleaner",
         rating: [...dummyRatingsData,...dummyRatingsData],
         createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)',
         updatedAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)',
@@ -243,14 +267,14 @@ export const ourSpecsData = [
 export const addressDummyData = {
     id: "addr_1",
     userId: "user_1",
-    name: "User 1",
-    email: "user1@example.com",
-    street: "Street for User 1",
-    city: "City for User 1",
-    state: "State for User 1",
-    zip: "Zip for User 1",
-    country: "Country for User 1",
-    phone: "Phone for User 1",
+    name: "John Doe",
+    email: "johndoe@example.com",
+    street: "123 Main St",
+    city: "New York",
+    state: "NY",
+    zip: "10001",
+    country: "USA",
+    phone: "1234567890",
     createdAt: 'Sat Jul 19 2025 14:51:25 GMT+0530 (India Standard Time)',
 }
 
@@ -306,8 +330,8 @@ export const orderDummyData = [
 
 export const dummyUserData = {
     id: "user_31dQbH27HVtovbs13X2cmqefddM",
-    name: "User 1",
-    email: "user1@example.com",
+    name: "GreatStack",
+    email: "greatstack@example.com",
     image: gs_logo,
     cart: {}
 }
@@ -316,14 +340,14 @@ export const storesDummyData = [
     {
         id: "cmemkb98v0001tat8r1hiyxhn",
         userId: "user_31dOriXqC4TATvc0brIhlYbwwc5",
-        name: "Store 1",
-        description: "Description for Store 1.",
-        username: "store1",
-        address: "Address for Store 1",
+        name: "GreatStack",
+        description: "GreatStack is the education marketplace where you can buy goodies related to coding and tech",
+        username: "greatstack",
+        address: "123 Maplewood Drive Springfield, IL 62704 USA",
         status: "approved",
         isActive: true,
         logo: gs_logo,
-        email: "store1@example.com",
+        email: "greatstack@example.com",
         contact: "+0 1234567890",
         createdAt: "2025-08-22T08:22:16.189Z",
         updatedAt: "2025-08-22T08:22:44.273Z",
@@ -332,14 +356,14 @@ export const storesDummyData = [
     {
         id: "cmemkqnzm000htat8u7n8cpte",
         userId: "user_31dQbH27HVtovbs13X2cmqefddM",
-        name: "Store 2",
-        description: "Description for Store 2.",
-        username: "store2",
-        address: "Address for Store 2",
+        name: "Happy Shop",
+        description: "At Happy Shop, we believe shopping should be simple, smart, and satisfying. Whether you're hunting for the latest fashion trends, top-notch electronics, home essentials, or unique lifestyle products — we've got it all under one digital roof.",
+        username: "happyshop",
+        address: "3rd Floor, Happy Shop , New Building, 123 street , c sector , NY, US",
         status: "approved",
         isActive: true,
         logo: happy_store,
-        email: "store2@example.com",
+        email: "happyshop@example.com",
         contact: "+0 123456789",
         createdAt: "2025-08-22T08:34:15.155Z",
         updatedAt: "2025-08-22T08:34:47.162Z",

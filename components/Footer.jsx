@@ -6,15 +6,7 @@ import { assets } from '@/assets/assets';
 const Footer = () => {
 
     const linkSections = [
-        {
-            title: "PRODUCTS",
-            links: [
-                { text: "Kids Bags", path: '/' },
-                { text: "Promotion Material", path: '/' },
-                { text: "Google Workspace", path: '/' },
-                { text: "Keychains", path: '/' },
-            ]
-        },
+       
         {
             title: "COMPANY",
             links: [
@@ -34,9 +26,9 @@ const Footer = () => {
     ];
 
     const contactInfo = [
-        { icon: Phone, text: "+1-212-456-7890" },
-        { icon: Mail, text: "contact@nexus.com" },
-        { icon: MapPin, text: "794 Francisco, CA 94102" }
+        { icon: Phone, text: "+91-9876543210" },
+        { icon: Mail, text: "contact@nexus.in" },
+        { icon: MapPin, text: "Hyderabad, Telangana 500001, India" }
     ];
 
     const socialLinks = [

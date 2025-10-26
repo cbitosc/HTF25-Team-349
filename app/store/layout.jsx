@@ -2,8 +2,8 @@ import StoreLayout from "@/components/store/StoreLayout";
 import {SignedIn, SignedOut, SignIn} from "@clerk/nextjs"
 
 export const metadata = {
-    title: "fiblaze. - Store Dashboard",
-    description: "fiblaze. - Store Dashboard",
+    title: "Nexus. - Store Dashboard",
+    description: "Nexus. - Store Dashboard",
 };
 
 export default function RootAdminLayout({ children }) {

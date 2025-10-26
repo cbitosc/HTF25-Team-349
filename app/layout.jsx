@@ -7,8 +7,8 @@ import { ClerkProvider } from "@clerk/nextjs";
 const outfit = Outfit({ subsets: ["latin"], weight: ["400", "500", "600"] });
 
 export const metadata = {
-    title: "fiblaze. - Shop smarter",
-    description: "fiblaze. - Shop smarter",
+    title: "Nexus. - Shop smarter",
+    description: "Nexus. - Shop smarter",
 };
 
 export default function RootLayout({ children }) {

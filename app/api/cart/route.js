@@ -7,6 +7,11 @@ import { NextResponse } from "next/server";
 export async function POST(request){
     try {
         const { userId } = getAuth(request)
+        
+        if (!userId) {
+            return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
+        }
+
         const { cart } = await request.json()
 
         // Save the cart to the user object
@@ -18,6 +23,9 @@ export async function POST(request){
         return NextResponse.json({ message: 'Cart updated' })
     } catch (error) {
         console.error(error);
+        if (error.code === 'P2025') {
+            return NextResponse.json({ error: 'User not found' }, { status: 404 })
+        }
         return NextResponse.json({ error: error.message }, { status: 400 })
     }
 }
@@ -27,9 +35,17 @@ export async function GET(request){
     try {
         const { userId } = getAuth(request)
         
+        if (!userId) {
+            return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
+        }
+
         const user = await prisma.user.findUnique({
             where: {id: userId}
         })
+
+        if (!user) {
+            return NextResponse.json({ error: 'User not found' }, { status: 404 })
+        }
 
         return NextResponse.json({ cart: user.cart })
     } catch (error) {
