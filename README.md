@@ -1,5 +1,14 @@
-﻿# HTF25-Team-349
+# HTF25-Team-349
 
 ## Nexus (PS-18)
+# User:
+<img width="1903" height="1080" alt="Nexus Preview" src="https://github.com/user-attachments/assets/4fe6b499-c9f6-47cd-a6d8-ee8f004448e9" />
 
-<img width="1901" height="1080" alt="image" src="https://github.com/user-attachments/assets/689c3ba0-3f7d-4f10-bc3d-16b5e4269639" />
+
+---
+
+### Demo Credentials  
+> **(For both Admin and User)**
+
+- **Email:** `black66@mechanicspedia.com`  
+- **Password:** `Kmec1234$`
